@@ -1,6 +1,10 @@
 from uuid import uuid4 as uuid
 
 class Bottle:
+    """
+    This is an individual Bottle.
+    Bottle references a single bottle for the bottleship [instead of 'battleship'] game.
+    """
     def __init__(self, name: str) -> None:
         self.id = uuid()
         self.is_destroyed = False
